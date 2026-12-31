@@ -1,0 +1,1066 @@
+{
+  "/Game/Maps/Infinity/Infinity": {
+    "name": "Abyss",
+    "spots": [
+      {"name": "Tower", "site": "A", "at": [3279, -84, 1200], "common": true},
+      {"name": "Security", "site": "A", "at": [4967, -2857, 800], "common": true},
+      {"name": "Bridge", "site": "A", "at": [5666, -386, 799], "common": true},
+      {"name": "Site block", "site": "A", "at": [4847, -1411, 799], "common": true},
+      {"name": "Blue barrels", "site": "A", "at": [4545, -326, 413], "common": true},
+      {"name": "Exit block", "site": "A", "at": [4063, 398, 800], "common": true},
+      {"name": "Main crate", "site": "A", "at": [4485, 1362, 810], "common": true},
+      {"name": "Main nook", "site": "A", "at": [5425, 2267, 1000], "common": true},
+      {"name": "Back site", "site": "A", "at": [5811, -2074, 800], "common": true},
+      {"name": "Link", "site": "A", "at": [3159, -2013, 997], "common": true},
+      {"name": "Exit left corner", "site": "A", "at": [5811, 579, 800], "common": true},
+      {"name": "Tower", "site": "B", "at": [-3954, -2677, 1000], "common": true},
+      {"name": "Back ledge", "site": "B", "at": [-4919, -2134, 1001], "common": true},
+      {"name": "Site boxes", "site": "B", "at": [-3713, -1531, 598], "common": true},
+      {"name": "Default box", "site": "B", "at": [-5220, -1326, 1000], "common": true},
+      {"name": "Inside corner", "site": "B", "at": [-3834, -567, 627], "common": true},
+      {"name": "Nest", "site": "B", "at": [-4316, 2146, 760], "common": true},
+      {"name": "Danger pillar", "site": "B", "at": [-5582, 1314, 470], "common": true},
+      {"name": "Back low corner", "site": "B", "at": [-5883, -84, 598], "common": true},
+      {"name": "Link", "site": "B", "at": [-1784, -2194, 800], "common": true},
+      {"name": "Main box", "site": "B", "at": [-5220, 1784, 400], "common": true},
+      {"name": "Library", "site": "Mid", "at": [-603, -265, 811], "common": true},
+      {"name": "Catwalk", "site": "Mid", "at": [1350, 1362, 1000], "common": true},
+      {"name": "Top", "site": "Mid", "at": [567, -1290, 1000], "common": true},
+      {"name": "Bend", "site": "Mid", "at": [-1664, 1061, 900], "common": true}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[3400, 3472], [3279, 1784], [4606, 1664], [4726, 1061], [4967, 338], [4606, -145]], "steps": [
+        {"spot": 6, "turn": 59, "far_m": 14, "up": 0, "from": [3309, 2194]},
+        {"spot": 7, "turn": 105, "far_m": 22, "up": 5, "from": [3283, 1835]},
+        {"spot": 2, "turn": -50, "far_m": 26, "up": 0, "from": [4197, 1701]},
+        {"spot": 10, "turn": 69, "far_m": 9, "up": 0, "from": [4871, 627]},
+        {"spot": 0, "turn": -84, "far_m": 18, "up": 13, "from": [4871, 627]},
+        {"spot": 5, "turn": -57, "far_m": 9, "up": 0, "from": [4967, 338]},
+        {"spot": 4, "inside": true},
+        {"spot": 3, "inside": true},
+        {"spot": 9, "inside": true}
+      ]},
+      {"site": "A", "name": "A Vent", "path": [[603, 1302], [603, 0], [1109, 0], [1652, -265], [2315, -265], [3098, -145], [3581, 0], [3882, 0]], "steps": [
+        {"spot": 22, "turn": 95, "far_m": 8, "up": -15, "from": [603, 1302]},
+        {"spot": 21, "turn": -73, "far_m": 13, "up": -17, "from": [603, 100]},
+        {"spot": 0, "turn": 3, "far_m": 7, "up": 0, "from": [2576, -225]},
+        {"spot": 2, "turn": -12, "far_m": 31, "up": -7, "from": [2576, -225]},
+        {"spot": 10, "turn": 5, "far_m": 34, "up": -7, "from": [2576, -225]},
+        {"spot": 9, "turn": -92, "far_m": 19, "up": -6, "from": [2942, -169]},
+        {"spot": 5, "turn": 15, "far_m": 10, "up": -23, "from": [3243, -101]},
+        {"spot": 6, "inside": true},
+        {"spot": 3, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[-3111, 2990], [-3111, 1543], [-3954, 1483], [-4437, 579], [-4437, -386]], "steps": [
+        {"spot": 17, "turn": -74, "far_m": 26, "up": 2, "from": [-3111, 2008]},
+        {"spot": 20, "turn": -98, "far_m": 13, "up": -3, "from": [-4196, 1031]},
+        {"spot": 14, "turn": 5, "far_m": 26, "up": 12, "from": [-4196, 1031]},
+        {"spot": 12, "turn": 15, "far_m": 33, "up": 9, "from": [-4196, 1031]},
+        {"spot": 11, "turn": 34, "far_m": 35, "up": 8, "from": [-4340, 760]},
+        {"spot": 18, "turn": -67, "far_m": 16, "up": 2, "from": [-4437, 528]},
+        {"spot": 15, "inside": true},
+        {"spot": 13, "inside": true},
+        {"spot": 16, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Mid Bottom", "path": [[-96, 1905], [-338, 1061], [-217, 96], [-338, -1109]], "steps": [
+        {"spot": 23, "turn": 33, "far_m": 28, "up": 4, "from": [-252, 1359]},
+        {"spot": 21, "turn": -67, "far_m": 4, "up": 2, "from": [-242, -155]},
+        {"spot": 24, "inside": true},
+        {"spot": 22, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Ascent/Ascent": {
+    "name": "Ascent",
+    "spots": [
+      {"name": "Heaven", "site": "A", "at": [6097, -8070, 806], "common": true},
+      {"name": "Hell", "site": "A", "at": [5748, -7916, 500], "common": true},
+      {"name": "Generator", "site": "A", "at": [5469, -7498, 500], "common": true},
+      {"name": "Dice", "site": "A", "at": [6376, -7414, 500], "common": true},
+      {"name": "Back site box", "site": "A", "at": [6655, -7679, 503], "common": true},
+      {"name": "Near right box", "site": "A", "at": [6906, -6019, 400], "common": true},
+      {"name": "Near left corner", "site": "A", "at": [5050, -5656, 400], "common": true},
+      {"name": "Tree", "site": "A", "at": [4004, -5977, 400], "common": true},
+      {"name": "Main cubby", "site": "A", "at": [6724, -4652, 400], "common": false},
+      {"name": "Wine", "site": "A", "at": [7282, -4693, 300], "common": true},
+      {"name": "Orb corner", "site": "A", "at": [4283, -5140, 400], "common": false},
+      {"name": "Garden", "site": "A", "at": [4143, -7023, 521], "common": false},
+      {"name": "Boat House", "site": "B", "at": [-4436, -7721, -104], "common": true},
+      {"name": "Stairs", "site": "B", "at": [-1186, -8446, 100], "common": true},
+      {"name": "Market", "site": "B", "at": [-530, -7442, 75], "common": true},
+      {"name": "Logs", "site": "B", "at": [-879, -6577, 100], "common": true},
+      {"name": "Back lane", "site": "B", "at": [-3781, -6577, 150], "common": true},
+      {"name": "Site boxes", "site": "B", "at": [-3251, -7860, -100], "common": true},
+      {"name": "Back site box", "site": "B", "at": [-3139, -8530, -98], "common": true},
+      {"name": "Boat", "site": "B", "at": [-2107, -7693, 100], "common": false},
+      {"name": "Main cubby", "site": "B", "at": [-1437, -5433, 100], "common": true},
+      {"name": "Main box", "site": "B", "at": [-2302, -6186, 100], "common": false},
+      {"name": "Cubby", "site": "Mid", "at": [3655, -4721, 400], "common": true},
+      {"name": "Pizza", "site": "Mid", "at": [1842, -7372, 300], "common": true},
+      {"name": "Market corner", "site": "Mid", "at": [1283, -8349, 300], "common": false},
+      {"name": "Bottom boxes", "site": "Mid", "at": [656, -5698, 203], "common": true},
+      {"name": "Catwalk", "site": "Mid", "at": [2441, -5279, 400], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[4422, -4094], [4492, -4652], [5678, -4680], [6097, -4861], [6097, -5489], [6097, -6047]], "steps": [
+        {"spot": 10, "turn": -15, "far_m": 11, "up": 0, "from": [4422, -4094]},
+        {"spot": 8, "turn": 76, "far_m": 23, "up": 0, "from": [4460, -4398]},
+        {"spot": 9, "turn": 77, "far_m": 28, "up": -2, "from": [4460, -4398]},
+        {"spot": 0, "turn": -63, "far_m": 33, "up": 7, "from": [5864, -4760]},
+        {"spot": 6, "turn": -81, "far_m": 11, "up": 0, "from": [6097, -5489]},
+        {"spot": 5, "turn": 62, "far_m": 9, "up": 0, "from": [6097, -5590]},
+        {"spot": 7, "turn": -81, "far_m": 21, "up": 0, "from": [6097, -5641]},
+        {"spot": 3, "inside": true},
+        {"spot": 2, "inside": true}
+      ]},
+      {"site": "A", "name": "A Tree", "path": [[3446, -5140], [3585, -5768], [4283, -5935], [4841, -5977], [5539, -6047]], "steps": [
+        {"spot": 26, "turn": -95, "far_m": 10, "up": 0, "from": [3446, -5140]},
+        {"spot": 7, "turn": 35, "far_m": 6, "up": 0, "from": [3539, -5558]},
+        {"spot": 5, "turn": 72, "far_m": 33, "up": 0, "from": [3574, -5715]},
+        {"spot": 11, "turn": -64, "far_m": 12, "up": 6, "from": [3884, -5839]},
+        {"spot": 6, "turn": 55, "far_m": 4, "up": 0, "from": [4790, -5973]},
+        {"spot": 0, "turn": -64, "far_m": 22, "up": 11, "from": [5339, -6027]},
+        {"spot": 2, "inside": true},
+        {"spot": 3, "inside": true},
+        {"spot": 1, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[-1855, -3815], [-2581, -4791], [-1995, -5907], [-1158, -6047], [-1186, -6605]], "steps": [
+        {"spot": 21, "turn": 41, "far_m": 16, "up": 0, "from": [-2430, -4588]},
+        {"spot": 15, "turn": 25, "far_m": 16, "up": 0, "from": [-2159, -5595]},
+        {"spot": 20, "turn": 95, "far_m": 7, "up": 0, "from": [-2042, -5818]},
+        {"spot": 13, "turn": -75, "far_m": 25, "up": 0, "from": [-1420, -6003]},
+        {"spot": 19, "turn": -27, "far_m": 19, "up": 0, "from": [-1158, -6047]},
+        {"spot": 16, "turn": -83, "far_m": 26, "up": 1, "from": [-1176, -6402]},
+        {"spot": 14, "inside": true},
+        {"spot": 17, "inside": true},
+        {"spot": 18, "inside": true}
+      ]},
+      {"site": "B", "name": "Market", "path": [[1144, -6047], [935, -7442], [237, -7302], [-321, -7512], [-1018, -7512]], "steps": [
+        {"spot": 25, "turn": -117, "far_m": 6, "up": 0, "from": [1144, -6047]},
+        {"spot": 24, "turn": 12, "far_m": 23, "up": 2, "from": [1144, -6047]},
+        {"spot": 23, "turn": 44, "far_m": 13, "up": 4, "from": [1099, -6346]},
+        {"spot": 19, "turn": -72, "far_m": 31, "up": -3, "from": [972, -7193]},
+        {"spot": 15, "turn": -61, "far_m": 11, "up": -10, "from": [-371, -7512]},
+        {"spot": 13, "turn": 49, "far_m": 13, "up": -9, "from": [-371, -7512]},
+        {"spot": 20, "turn": -66, "far_m": 23, "up": -4, "from": [-520, -7512]},
+        {"spot": 14, "inside": true},
+        {"spot": 17, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Top Mid", "path": [[2190, -1861], [2051, -2699], [1911, -3675], [1493, -4233]], "steps": [
+        {"spot": 26, "turn": 60, "far_m": 16, "up": 7, "from": [1815, -3804]},
+        {"spot": 25, "inside": true},
+        {"spot": 22, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Duality/Duality": {
+    "name": "Bind",
+    "spots": [
+      {"name": "U-Hall", "site": "A", "at": [10358, 152, 200], "common": true},
+      {"name": "Triple boxes", "site": "A", "at": [11070, 1642, 100], "common": true},
+      {"name": "Truck", "site": "A", "at": [11235, 2933, 100], "common": true},
+      {"name": "Heaven", "site": "A", "at": [12841, 3297, 400], "common": true},
+      {"name": "Short cubby", "site": "A", "at": [8620, 235, 202], "common": true},
+      {"name": "Bath boxes", "site": "A", "at": [9911, 3893, 100], "common": true},
+      {"name": "Back site", "site": "A", "at": [11235, 3827, 100], "common": true},
+      {"name": "CT door", "site": "A", "at": [11682, 815, 26], "common": true},
+      {"name": "Short box", "site": "A", "at": [9712, 2503, 100], "common": false},
+      {"name": "Bath cubby", "site": "A", "at": [8868, 5002, 102], "common": false},
+      {"name": "Elbow", "site": "B", "at": [11235, -7048, 308], "common": true},
+      {"name": "Back hall", "site": "B", "at": [12427, -4068, 301], "common": true},
+      {"name": "Tube", "site": "B", "at": [12030, -4863, 304], "common": true},
+      {"name": "Garden cubby", "site": "B", "at": [8951, -5939, 300], "common": true},
+      {"name": "Teleporter cubby", "site": "B", "at": [9249, -7130, 299], "common": true},
+      {"name": "Hookah left corner", "site": "B", "at": [8322, -4515, 500], "common": true},
+      {"name": "Hookah box", "site": "B", "at": [9812, -4134, 501], "common": true},
+      {"name": "Under window", "site": "B", "at": [10027, -4151, 267], "common": true},
+      {"name": "Back right corner", "site": "B", "at": [11599, -3754, 304], "common": true},
+      {"name": "Site left box", "site": "B", "at": [10077, -6303, 328], "common": true},
+      {"name": "Near garden box", "site": "B", "at": [11020, -5674, 315], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Short", "path": [[7461, 815], [8123, 732], [8951, 732], [9613, 980], [9944, 1642]], "steps": [
+        {"spot": 4, "turn": -25, "far_m": 10, "up": 10, "from": [7767, 776]},
+        {"spot": 2, "turn": 25, "far_m": 30, "up": -2, "from": [9093, 785]},
+        {"spot": 0, "turn": -60, "far_m": 12, "up": 0, "from": [9424, 909]},
+        {"spot": 5, "turn": 25, "far_m": 24, "up": -1, "from": [9850, 1453]},
+        {"spot": 1, "inside": true},
+        {"spot": 7, "inside": true},
+        {"spot": 6, "inside": true}
+      ]},
+      {"site": "A", "name": "Showers", "path": [[7461, 4621], [8123, 4324], [8951, 4456], [9315, 3463], [9696, 3181], [10110, 3132]], "steps": [
+        {"spot": 9, "turn": 61, "far_m": 11, "up": 0, "from": [8029, 4366]},
+        {"spot": 3, "turn": 35, "far_m": 34, "up": 5, "from": [9442, 3369]},
+        {"spot": 5, "turn": 97, "far_m": 7, "up": 0, "from": [9569, 3275]},
+        {"spot": 2, "inside": true},
+        {"spot": 6, "inside": true},
+        {"spot": 1, "inside": true},
+        {"spot": 7, "inside": true}
+      ]},
+      {"site": "B", "name": "B Long", "path": [[6468, -5641], [7461, -6551], [8455, -6551], [9199, -6303], [9696, -5641], [10275, -5310]], "steps": [
+        {"spot": 14, "turn": -28, "far_m": 12, "up": 3, "from": [8157, -6551]},
+        {"spot": 13, "turn": 92, "far_m": 4, "up": 1, "from": [9100, -6336]},
+        {"spot": 18, "turn": -7, "far_m": 34, "up": 0, "from": [9230, -6261]},
+        {"spot": 20, "turn": -46, "far_m": 15, "up": 1, "from": [9541, -5848]},
+        {"spot": 19, "turn": -90, "far_m": 8, "up": 2, "from": [9696, -5641]},
+        {"spot": 10, "turn": -83, "far_m": 20, "up": 0, "from": [10052, -5437]},
+        {"spot": 17, "inside": true},
+        {"spot": 16, "inside": true},
+        {"spot": 12, "inside": true}
+      ]},
+      {"site": "B", "name": "Hookah", "path": [[7130, -2959], [8123, -2992], [8918, -3025], [8951, -3323], [8951, -3903], [9117, -4317], [9779, -4399], [10242, -4399], [10606, -4399]], "steps": [
+        {"spot": 17, "turn": -20, "far_m": 31, "up": 4, "from": [7130, -2959]},
+        {"spot": 15, "turn": -37, "far_m": 10, "up": 0, "from": [8951, -3692]},
+        {"spot": 16, "turn": 28, "far_m": 6, "up": 0, "from": [9269, -4336]},
+        {"spot": 11, "turn": 11, "far_m": 33, "up": -3, "from": [9117, -4317]},
+        {"spot": 10, "turn": -68, "far_m": 29, "up": -4, "from": [10191, -4399]},
+        {"spot": 19, "turn": -98, "far_m": 19, "up": -4, "from": [10333, -4399]},
+        {"spot": 18, "turn": 32, "far_m": 12, "up": -2, "from": [10561, -4399]},
+        {"spot": 12, "inside": true},
+        {"spot": 13, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Foxtrot/Foxtrot": {
+    "name": "Breeze",
+    "spots": [
+      {"name": "Left pyramid", "site": "A", "at": [5763, 4377, null], "common": true},
+      {"name": "Behind pyramids", "site": "A", "at": [5763, 5325, null], "common": true},
+      {"name": "Far pyramid", "site": "A", "at": [5414, 6539, null], "common": true},
+      {"name": "Cave", "site": "A", "at": [6558, 5953, null], "common": true},
+      {"name": "Metal box", "site": "A", "at": [6809, 4028, null], "common": true},
+      {"name": "Wood doors", "site": "A", "at": [5205, 3121, null], "common": true},
+      {"name": "Bridge", "site": "A", "at": [8553, 3888, null], "common": true},
+      {"name": "Back corner", "site": "A", "at": [6391, 7027, null], "common": false},
+      {"name": "Near boxes", "site": "A", "at": [4437, 4684, null], "common": true},
+      {"name": "Main cubby", "site": "A", "at": [2903, 6023, null], "common": false},
+      {"name": "Ramp", "site": "A", "at": [7018, 2884, null], "common": false},
+      {"name": "Back", "site": "B", "at": [7576, -5947, null], "common": true},
+      {"name": "Back left tower", "site": "B", "at": [6391, -5487, null], "common": true},
+      {"name": "Back right tower", "site": "B", "at": [8762, -5947, null], "common": true},
+      {"name": "Pillar", "site": "B", "at": [8065, -4691, null], "common": true},
+      {"name": "Wall", "site": "B", "at": [8902, -3366, null], "common": true},
+      {"name": "Arches", "site": "B", "at": [9669, -2878, null], "common": false},
+      {"name": "Near right corner", "site": "B", "at": [6251, -3785, null], "common": true},
+      {"name": "Tunnel", "site": "B", "at": [6251, -2180, null], "common": true},
+      {"name": "Elbow", "site": "B", "at": [4856, -3157, null], "common": true},
+      {"name": "Main box", "site": "B", "at": [4828, -5180, null], "common": true},
+      {"name": "Window", "site": "B", "at": [2694, -4971, null], "common": false},
+      {"name": "Nest", "site": "Mid", "at": [8553, -436, null], "common": true},
+      {"name": "Top box", "site": "Mid", "at": [7604, -562, null], "common": true},
+      {"name": "Pillar", "site": "Mid", "at": [5177, 191, null], "common": true},
+      {"name": "Double doors", "site": "Mid", "at": [5763, 2493, null], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[2694, 5632], [3531, 5521], [4228, 5493], [4786, 5493]], "steps": [
+        {"spot": 8, "turn": -21, "far_m": 20, "up": 0, "from": [2694, 5632]},
+        {"spot": 1, "turn": 2, "far_m": 31, "up": 0, "from": [2694, 5632]},
+        {"spot": 0, "turn": -15, "far_m": 33, "up": 0, "from": [2694, 5632]},
+        {"spot": 2, "turn": 29, "far_m": 26, "up": 0, "from": [2986, 5593]},
+        {"spot": 3, "turn": 14, "far_m": 35, "up": 0, "from": [3112, 5576]},
+        {"spot": 5, "turn": -53, "far_m": 29, "up": 0, "from": [3531, 5521]},
+        {"spot": 4, "turn": -23, "far_m": 35, "up": 0, "from": [3661, 5515]}
+      ]},
+      {"site": "A", "name": "Wood doors", "path": [[3949, 2284], [5205, 2423], [5344, 2982], [5902, 3400]], "steps": [
+        {"spot": 0, "turn": 60, "far_m": 22, "up": 0, "from": [4912, 2391]},
+        {"spot": 5, "turn": 67, "far_m": 8, "up": 0, "from": [4995, 2400]},
+        {"spot": 1, "turn": 69, "far_m": 30, "up": 0, "from": [4995, 2400]},
+        {"spot": 24, "turn": -95, "far_m": 22, "up": 0, "from": [5121, 2414]},
+        {"spot": 8, "turn": 35, "far_m": 22, "up": 0, "from": [5248, 2595]},
+        {"spot": 4, "inside": true},
+        {"spot": 6, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[2833, -4691], [4089, -4691], [5344, -4650], [6042, -4650], [6600, -4650]], "steps": [
+        {"spot": 20, "turn": -14, "far_m": 21, "up": 0, "from": [2833, -4691]},
+        {"spot": 18, "turn": 50, "far_m": 32, "up": 0, "from": [4256, -4686]},
+        {"spot": 19, "turn": 89, "far_m": 15, "up": 0, "from": [4884, -4665]},
+        {"spot": 11, "turn": -33, "far_m": 24, "up": 0, "from": [5562, -4650]},
+        {"spot": 15, "turn": 22, "far_m": 35, "up": 0, "from": [5649, -4650]},
+        {"spot": 17, "turn": 71, "far_m": 9, "up": 0, "from": [5955, -4650]},
+        {"spot": 12, "turn": -58, "far_m": 10, "up": 0, "from": [5867, -4650]},
+        {"spot": 14, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Mid", "path": [[2135, 191], [3531, 191], [4647, 889], [5484, 610]], "steps": [
+        {"spot": 24, "turn": -67, "far_m": 10, "up": 0, "from": [4395, 731]},
+        {"spot": 23, "turn": -53, "far_m": 35, "up": 0, "from": [4359, 709]},
+        {"spot": 5, "turn": 104, "far_m": 24, "up": 0, "from": [5005, 769]},
+        {"spot": 22, "turn": 0, "far_m": 35, "up": 0, "from": [5245, 690]},
+        {"spot": 18, "turn": -54, "far_m": 30, "up": 0, "from": [5324, 663]}
+      ]},
+      {"site": "B", "name": "Elbow", "path": [[3531, -3157], [5205, -3157], [6111, -2459], [6460, -925], [7716, -1064], [7716, -3157]], "steps": [
+        {"spot": 19, "turn": 0, "far_m": 13, "up": 0, "from": [3531, -3157]},
+        {"spot": 20, "turn": -92, "far_m": 20, "up": 0, "from": [4912, -3157]},
+        {"spot": 18, "turn": 10, "far_m": 8, "up": 0, "from": [5742, -2744]},
+        {"spot": 14, "turn": 6, "far_m": 35, "up": 0, "from": [7716, -1232]},
+        {"spot": 12, "turn": -25, "far_m": 32, "up": 0, "from": [7716, -2613]},
+        {"spot": 13, "turn": 17, "far_m": 35, "up": 0, "from": [7716, -2613]},
+        {"spot": 15, "turn": 78, "far_m": 12, "up": 0, "from": [7716, -3115]},
+        {"spot": 17, "inside": true},
+        {"spot": 11, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Rook/Rook": {
+    "name": "Corrode",
+    "spots": [
+      {"name": "Pocket crate", "site": "A", "at": [5497, -1797, 600], "common": true},
+      {"name": "Pocket corner", "site": "A", "at": [5818, -3262, 600], "common": true},
+      {"name": "Elbow", "site": "A", "at": [4004, -3331, 599], "common": true},
+      {"name": "Site crate", "site": "A", "at": [4353, -2145, 600], "common": true},
+      {"name": "Back site crate", "site": "A", "at": [4939, -1657, 600], "common": true},
+      {"name": "Yard box", "site": "A", "at": [5022, -932, 555], "common": true},
+      {"name": "Yard rock", "site": "A", "at": [3027, -471, 500], "common": true},
+      {"name": "Yard near corner", "site": "A", "at": [2958, -2243, 600], "common": true},
+      {"name": "Yard far corner", "site": "A", "at": [5818, -569, 600], "common": true},
+      {"name": "Main crate", "site": "A", "at": [4213, 1384, 400], "common": true},
+      {"name": "Link", "site": "A", "at": [2260, -1169, 500], "common": true},
+      {"name": "Tower", "site": "B", "at": [-3390, -3052, 1200], "common": true},
+      {"name": "Back block", "site": "B", "at": [-3069, -1797, 600], "common": true},
+      {"name": "Front block", "site": "B", "at": [-4129, -1797, 600], "common": true},
+      {"name": "Back left corner", "site": "B", "at": [-2972, -2634, 600], "common": true},
+      {"name": "Elbow", "site": "B", "at": [-5343, -2634, 700], "common": true},
+      {"name": "Right recess", "site": "B", "at": [-5022, -1448, 700], "common": true},
+      {"name": "Near right crate", "site": "B", "at": [-3209, -890, 600], "common": true},
+      {"name": "Link", "site": "B", "at": [-1925, -1797, 600], "common": true},
+      {"name": "Main corner", "site": "B", "at": [-4994, -262, 701], "common": true},
+      {"name": "Main crate", "site": "B", "at": [-4129, -332, 700], "common": false},
+      {"name": "Window", "site": "Mid", "at": [28, -2564, 692], "common": true},
+      {"name": "Top corner", "site": "Mid", "at": [446, -1797, 601], "common": true},
+      {"name": "Half wall", "site": "Mid", "at": [167, -332, 535], "common": true},
+      {"name": "Stairs box", "site": "Mid", "at": [419, 575, 495], "common": true},
+      {"name": "Bottom corner", "site": "Mid", "at": [-670, -123, 600], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[2958, 2249], [2818, 994], [4492, 994], [4422, 156], [4213, -541], [4353, -960]], "steps": [
+        {"spot": 9, "turn": 87, "far_m": 13, "up": 0, "from": [2885, 1596]},
+        {"spot": 7, "turn": -23, "far_m": 33, "up": 3, "from": [4466, 680]},
+        {"spot": 10, "turn": -44, "far_m": 24, "up": 1, "from": [4378, 7]},
+        {"spot": 5, "turn": 78, "far_m": 9, "up": 4, "from": [4228, -491]},
+        {"spot": 4, "inside": true},
+        {"spot": 3, "inside": true},
+        {"spot": 6, "inside": true},
+        {"spot": 0, "inside": true}
+      ]},
+      {"site": "A", "name": "A Link", "path": [[1563, -53], [1283, -1378], [2400, -1239], [3097, -1378], [3237, -1657]], "steps": [
+        {"spot": 23, "turn": -67, "far_m": 14, "up": 1, "from": [1563, -53]},
+        {"spot": 25, "turn": -76, "far_m": 22, "up": 3, "from": [1563, -53]},
+        {"spot": 10, "turn": 90, "far_m": 9, "up": 0, "from": [1366, -985]},
+        {"spot": 5, "turn": 0, "far_m": 35, "up": 1, "from": [1588, -1340]},
+        {"spot": 6, "turn": 34, "far_m": 12, "up": 0, "from": [2095, -1277]},
+        {"spot": 7, "turn": -69, "far_m": 9, "up": 6, "from": [2798, -1318]},
+        {"spot": 3, "inside": true},
+        {"spot": 4, "inside": true},
+        {"spot": 2, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[-2902, 1552], [-2762, 17], [-4436, 87], [-4367, -681], [-4506, -1239]], "steps": [
+        {"spot": 19, "turn": -82, "far_m": 23, "up": 0, "from": [-2786, 273]},
+        {"spot": 20, "turn": 50, "far_m": 5, "up": 0, "from": [-3777, 59]},
+        {"spot": 16, "turn": 54, "far_m": 19, "up": 0, "from": [-3828, 61]},
+        {"spot": 13, "turn": 92, "far_m": 19, "up": -3, "from": [-4132, 74]},
+        {"spot": 11, "turn": 13, "far_m": 33, "up": 9, "from": [-4436, 87]},
+        {"spot": 17, "turn": 99, "far_m": 12, "up": -5, "from": [-4392, -782]},
+        {"spot": 18, "turn": 82, "far_m": 27, "up": -2, "from": [-4392, -782]},
+        {"spot": 12, "inside": true},
+        {"spot": 15, "inside": true}
+      ]},
+      {"site": "B", "name": "B Link", "path": [[-391, -1797], [-1367, -1936], [-2344, -1825], [-2902, -1518]], "steps": [
+        {"spot": 21, "turn": 110, "far_m": 9, "up": 6, "from": [-391, -1797]},
+        {"spot": 18, "turn": -8, "far_m": 15, "up": 0, "from": [-391, -1797]},
+        {"spot": 12, "turn": -8, "far_m": 27, "up": 0, "from": [-391, -1797]},
+        {"spot": 17, "turn": -39, "far_m": 13, "up": 0, "from": [-2292, -1830]},
+        {"spot": 14, "turn": 105, "far_m": 10, "up": 0, "from": [-2716, -1620]},
+        {"spot": 11, "turn": 90, "far_m": 17, "up": 21, "from": [-2623, -1671]},
+        {"spot": 13, "inside": true},
+        {"spot": 16, "inside": true},
+        {"spot": 19, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Mid", "path": [[167, 2110], [28, 1273], [28, 296], [-251, -820]], "steps": [
+        {"spot": 24, "turn": 19, "far_m": 16, "up": 0, "from": [167, 2110]},
+        {"spot": 23, "turn": 9, "far_m": 24, "up": 1, "from": [167, 2110]},
+        {"spot": 25, "turn": -56, "far_m": 8, "up": 7, "from": [28, 347]},
+        {"spot": 21, "turn": 18, "far_m": 23, "up": 3, "from": [-118, -286]},
+        {"spot": 22, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Canyon/Canyon": {
+    "name": "Fracture",
+    "spots": [
+      {"name": "Dish", "site": "A", "at": [10750, 1999, 550], "common": true},
+      {"name": "Drop", "site": "A", "at": [9310, 2938, 850], "common": true},
+      {"name": "Under drop", "site": "A", "at": [8747, 2437, 550], "common": true},
+      {"name": "Back platform", "site": "A", "at": [8284, 4378, 906], "common": true},
+      {"name": "Under platform", "site": "A", "at": [7683, 4190, 545], "common": true},
+      {"name": "Back right corner", "site": "A", "at": [8872, 4566, 545], "common": true},
+      {"name": "Link", "site": "A", "at": [8309, 1937, 550], "common": true},
+      {"name": "Near right box", "site": "A", "at": [7870, 2976, 550], "common": true},
+      {"name": "Main box", "site": "A", "at": [6305, 3777, 555], "common": true},
+      {"name": "Door box", "site": "A", "at": [5279, 2688, 600], "common": false},
+      {"name": "Rope", "site": "A", "at": [6681, 935, 496], "common": true},
+      {"name": "Tower", "site": "B", "at": [9122, -5951, 1000], "common": true},
+      {"name": "Back site", "site": "B", "at": [7495, -6389, 750], "common": true},
+      {"name": "Site boxes", "site": "B", "at": [8208, -5312, 750], "common": true},
+      {"name": "Arcade box", "site": "B", "at": [10061, -4323, 500], "common": true},
+      {"name": "Arcade corner", "site": "B", "at": [9185, -4574, 538], "common": true},
+      {"name": "Canteen", "site": "B", "at": [7182, -3259, 546], "common": true},
+      {"name": "Generator", "site": "B", "at": [7996, -3322, 550], "common": true},
+      {"name": "Main corner", "site": "B", "at": [6681, -5888, 550], "common": true},
+      {"name": "Site stair corner", "site": "B", "at": [7432, -5638, 585], "common": false},
+      {"name": "Tree box", "site": "B", "at": [5742, -3948, 310], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[4928, 2876], [5554, 3502], [6556, 3502], [7307, 3564], [7808, 3627]], "steps": [
+        {"spot": 9, "turn": -73, "far_m": 4, "up": 0, "from": [4928, 2876]},
+        {"spot": 10, "turn": -93, "far_m": 26, "up": -2, "from": [4928, 2876]},
+        {"spot": 8, "turn": 48, "far_m": 4, "up": 1, "from": [6055, 3502]},
+        {"spot": 4, "turn": 36, "far_m": 10, "up": 0, "from": [6906, 3531]},
+        {"spot": 2, "turn": -38, "far_m": 20, "up": 0, "from": [7057, 3543]},
+        {"spot": 7, "turn": -46, "far_m": 9, "up": 0, "from": [7207, 3556]},
+        {"spot": 6, "turn": -71, "far_m": 18, "up": 0, "from": [7507, 3589]},
+        {"spot": 3, "inside": true},
+        {"spot": 5, "inside": true}
+      ]},
+      {"site": "A", "name": "A Drop", "path": [[11063, 1874], [10562, 2876], [9435, 2938], [8872, 2876], [8309, 3251]], "steps": [
+        {"spot": 0, "turn": 42, "far_m": 3, "up": 0, "from": [11063, 1874]},
+        {"spot": 1, "turn": 48, "far_m": 15, "up": 12, "from": [10722, 2557]},
+        {"spot": 7, "turn": 2, "far_m": 19, "up": -7, "from": [9729, 2922]},
+        {"spot": 2, "turn": 58, "far_m": 5, "up": -6, "from": [8966, 2886]},
+        {"spot": 6, "turn": 49, "far_m": 12, "up": -3, "from": [8966, 2886]},
+        {"spot": 3, "turn": -41, "far_m": 15, "up": 14, "from": [8655, 3020]},
+        {"spot": 5, "turn": -70, "far_m": 15, "up": 0, "from": [8525, 3107]},
+        {"spot": 4, "inside": true}
+      ]},
+      {"site": "A", "name": "A Rope", "path": [[5554, 1498], [6556, 1248], [7432, 1123], [8309, 1624], [8434, 2375]], "steps": [
+        {"spot": 10, "turn": -14, "far_m": 12, "up": -5, "from": [5654, 1473]},
+        {"spot": 6, "turn": 34, "far_m": 17, "up": 1, "from": [6814, 1211]},
+        {"spot": 1, "turn": 45, "far_m": 29, "up": 6, "from": [6968, 1189]},
+        {"spot": 7, "turn": 79, "far_m": 19, "up": 0, "from": [7226, 1152]},
+        {"spot": 4, "turn": 70, "far_m": 27, "up": -2, "from": [8133, 1523]},
+        {"spot": 5, "turn": 47, "far_m": 31, "up": -2, "from": [8133, 1523]},
+        {"spot": 2, "turn": -69, "far_m": 3, "up": 0, "from": [8434, 2375]},
+        {"spot": 0, "inside": true},
+        {"spot": 8, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[5179, -4887], [6305, -5513], [7057, -5388], [7808, -5388]], "steps": [
+        {"spot": 20, "turn": 88, "far_m": 11, "up": 1, "from": [5179, -4887]},
+        {"spot": 18, "turn": -5, "far_m": 18, "up": 8, "from": [5179, -4887]},
+        {"spot": 19, "turn": 11, "far_m": 24, "up": 7, "from": [5179, -4887]},
+        {"spot": 13, "turn": 23, "far_m": 28, "up": 8, "from": [5439, -5031]},
+        {"spot": 16, "turn": 87, "far_m": 21, "up": -1, "from": [7057, -5388]},
+        {"spot": 12, "turn": -102, "far_m": 10, "up": 11, "from": [7708, -5388]},
+        {"spot": 11, "inside": true},
+        {"spot": 15, "inside": true},
+        {"spot": 17, "inside": true}
+      ]},
+      {"site": "B", "name": "B Arcade", "path": [[11063, -3009], [10562, -4261], [10061, -4949], [9435, -4261], [8809, -4386], [8559, -4762]], "steps": [
+        {"spot": 14, "turn": -16, "far_m": 17, "up": 3, "from": [11063, -3009]},
+        {"spot": 15, "turn": -31, "far_m": 22, "up": 3, "from": [10970, -3241]},
+        {"spot": 13, "inside": true},
+        {"spot": 11, "inside": true},
+        {"spot": 17, "inside": true},
+        {"spot": 12, "inside": true}
+      ]},
+      {"site": "B", "name": "B Tower", "path": [[10562, -4887], [9936, -5513], [9248, -5575], [9122, -6389]], "steps": [
+        {"spot": 14, "turn": -109, "far_m": 8, "up": -9, "from": [10406, -5043]},
+        {"spot": 11, "turn": 54, "far_m": 4, "up": 0, "from": [9354, -5566]},
+        {"spot": 12, "turn": -78, "far_m": 17, "up": -9, "from": [9138, -6287]},
+        {"spot": 13, "inside": true},
+        {"spot": 15, "inside": true},
+        {"spot": 18, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Triad/Triad": {
+    "name": "Haven",
+    "spots": [
+      {"name": "Heaven", "site": "A", "at": [6617, -10452, 900], "common": true},
+      {"name": "Hell", "site": "A", "at": [6447, -10387, 300], "common": true},
+      {"name": "Back site box", "site": "A", "at": [7189, -9931, 300], "common": true},
+      {"name": "Long box", "site": "A", "at": [6356, -8746, 300], "common": true},
+      {"name": "Site crate", "site": "A", "at": [6161, -9736, 300], "common": true},
+      {"name": "Link corner", "site": "A", "at": [5679, -10777, 300], "common": false},
+      {"name": "Link", "site": "A", "at": [4859, -10673, 300], "common": true},
+      {"name": "Short pocket", "site": "A", "at": [5679, -7782, 304], "common": true},
+      {"name": "Long elbow", "site": "A", "at": [7294, -7131, 100], "common": false},
+      {"name": "Long cubby", "site": "A", "at": [4768, -5829, 301], "common": false},
+      {"name": "Sewer", "site": "A", "at": [4403, -8460, 5], "common": false},
+      {"name": "Back B", "site": "B", "at": [1929, -10608, 300], "common": true},
+      {"name": "Site box", "site": "B", "at": [1864, -9788, 300], "common": true},
+      {"name": "Left cubby", "site": "B", "at": [1148, -10087, 300], "common": false},
+      {"name": "Right cubby", "site": "B", "at": [2645, -10087, 300], "common": false},
+      {"name": "Near right boxes", "site": "B", "at": [2606, -8460, 300], "common": true},
+      {"name": "Near left corner", "site": "B", "at": [1174, -8460, 300], "common": false},
+      {"name": "Courtyard pocket", "site": "B", "at": [1122, -8004, 309], "common": false},
+      {"name": "Garage window", "site": "Mid", "at": [41, -9045, 798], "common": true},
+      {"name": "Garage crate", "site": "Mid", "at": [393, -7861, 100], "common": true},
+      {"name": "Garage door corner", "site": "Mid", "at": [-219, -7483, 100], "common": false},
+      {"name": "Courtyard box", "site": "Mid", "at": [2059, -6897, 101], "common": false},
+      {"name": "Platform", "site": "C", "at": [-3279, -9345, 402], "common": true},
+      {"name": "Back site", "site": "C", "at": [-3475, -10256, 200], "common": true},
+      {"name": "Site stack", "site": "C", "at": [-2133, -9553, 200], "common": true},
+      {"name": "Link corner", "site": "C", "at": [-1717, -10803, 200], "common": true},
+      {"name": "Garage exit box", "site": "C", "at": [-1886, -7913, 201], "common": true},
+      {"name": "Near left corner", "site": "C", "at": [-3279, -7939, 202], "common": true},
+      {"name": "Long cubby", "site": "C", "at": [-2081, -6532, 301], "common": true},
+      {"name": "Garage hall", "site": "C", "at": [-805, -8329, 200], "common": true}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Long", "path": [[4403, -6116], [5575, -6441], [6747, -7131], [6747, -8069], [6747, -8850]], "steps": [
+        {"spot": 9, "turn": 87, "far_m": 4, "up": 28, "from": [4647, -6184]},
+        {"spot": 8, "turn": 15, "far_m": 11, "up": 0, "from": [6269, -6850]},
+        {"spot": 2, "turn": -44, "far_m": 31, "up": 4, "from": [6356, -6901]},
+        {"spot": 0, "turn": -59, "far_m": 35, "up": 13, "from": [6617, -7055]},
+        {"spot": 3, "turn": -47, "far_m": 5, "up": 5, "from": [6747, -8381]},
+        {"spot": 4, "inside": true},
+        {"spot": 7, "inside": true},
+        {"spot": 1, "inside": true},
+        {"spot": 6, "inside": true}
+      ]},
+      {"site": "A", "name": "A Sewer", "path": [[3492, -7288], [3752, -8264], [4338, -8303], [5054, -8225], [5770, -8329]], "steps": [
+        {"spot": 10, "turn": 34, "far_m": 10, "up": -4, "from": [3622, -7776]},
+        {"spot": 7, "turn": 63, "far_m": 6, "up": 17, "from": [5341, -8267]},
+        {"spot": 3, "turn": -17, "far_m": 11, "up": 9, "from": [5341, -8267]},
+        {"spot": 5, "turn": -78, "far_m": 25, "up": 2, "from": [5532, -8295]},
+        {"spot": 2, "turn": -38, "far_m": 23, "up": 2, "from": [5627, -8308]},
+        {"spot": 4, "inside": true},
+        {"spot": 1, "inside": true},
+        {"spot": 0, "inside": true},
+        {"spot": 6, "inside": true}
+      ]},
+      {"site": "B", "name": "Mid Courtyard", "path": [[1799, -6376], [1799, -7483], [1825, -8264], [1825, -8850]], "steps": [
+        {"spot": 21, "turn": 27, "far_m": 6, "up": 0, "from": [1799, -6376]},
+        {"spot": 17, "turn": -24, "far_m": 17, "up": 7, "from": [1799, -6477]},
+        {"spot": 16, "turn": -73, "far_m": 7, "up": 0, "from": [1825, -8264]},
+        {"spot": 15, "turn": 76, "far_m": 8, "up": 0, "from": [1825, -8264]},
+        {"spot": 12, "inside": true},
+        {"spot": 11, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Mid Doors", "path": [[236, -5595], [171, -6506], [171, -7262], [106, -7939]], "steps": [
+        {"spot": 21, "turn": 61, "far_m": 22, "up": 0, "from": [229, -5696]},
+        {"spot": 19, "turn": 18, "far_m": 7, "up": 0, "from": [171, -7161]},
+        {"spot": 20, "turn": -75, "far_m": 4, "up": 0, "from": [156, -7418]},
+        {"spot": 29, "turn": -59, "far_m": 10, "up": 6, "from": [111, -7887]},
+        {"spot": 18, "inside": true}
+      ]},
+      {"site": "C", "name": "C Long", "path": [[-2628, -5204], [-2628, -6246], [-2628, -7288], [-2628, -8069]], "steps": [
+        {"spot": 28, "turn": 45, "far_m": 8, "up": 15, "from": [-2628, -5986]},
+        {"spot": 22, "turn": -14, "far_m": 27, "up": 6, "from": [-2628, -6715]},
+        {"spot": 27, "turn": -70, "far_m": 7, "up": 2, "from": [-2628, -7704]},
+        {"spot": 29, "turn": 77, "far_m": 19, "up": 0, "from": [-2628, -7913]},
+        {"spot": 26, "inside": true},
+        {"spot": 24, "inside": true},
+        {"spot": 23, "inside": true},
+        {"spot": 25, "inside": true}
+      ]},
+      {"site": "C", "name": "Garage", "path": [[106, -7939], [-415, -8329], [-1066, -8329], [-1717, -8460]], "steps": [
+        {"spot": 20, "turn": -91, "far_m": 6, "up": 0, "from": [106, -7939]},
+        {"spot": 29, "turn": -14, "far_m": 10, "up": 6, "from": [106, -7939]},
+        {"spot": 27, "turn": -43, "far_m": 30, "up": 2, "from": [-294, -8239]},
+        {"spot": 26, "turn": -23, "far_m": 11, "up": 3, "from": [-915, -8329]},
+        {"spot": 22, "turn": 14, "far_m": 24, "up": 6, "from": [-1116, -8339]},
+        {"spot": 24, "inside": true},
+        {"spot": 28, "inside": true},
+        {"spot": 25, "inside": true},
+        {"spot": 23, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Port/Port": {
+    "name": "Icebox",
+    "spots": [
+      {"name": "Nest", "site": "A", "at": [-6782, 865, 570], "common": true},
+      {"name": "Rafters", "site": "A", "at": [-7297, 4283, 497], "common": true},
+      {"name": "Screens", "site": "A", "at": [-5263, 3102, 100], "common": true},
+      {"name": "Pipes corner", "site": "A", "at": [-5127, 1000, 100], "common": true},
+      {"name": "Belt corner", "site": "A", "at": [-6117, -492, 112], "common": false},
+      {"name": "Site container", "site": "A", "at": [-6619, 3984, 200], "common": true},
+      {"name": "Yellow box", "site": "A", "at": [-6619, 2994, 200], "common": true},
+      {"name": "Back corner", "site": "A", "at": [-8111, 3984, 200], "common": true},
+      {"name": "Site box", "site": "A", "at": [-7907, 3876, 200], "common": false},
+      {"name": "Near box", "site": "A", "at": [-5941, 1312, 100], "common": false},
+      {"name": "Yellow", "site": "B", "at": [2713, 349, 102], "common": true},
+      {"name": "Cubby", "site": "B", "at": [1180, -939, 101], "common": true},
+      {"name": "Snowman", "site": "B", "at": [2469, 4459, 112], "common": true},
+      {"name": "Kitchen", "site": "B", "at": [-2279, 3374, 470], "common": true},
+      {"name": "Orange", "site": "B", "at": [-949, 1204, 100], "common": true},
+      {"name": "Back site", "site": "B", "at": [1858, 2628, 101], "common": true},
+      {"name": "Behind default", "site": "B", "at": [1316, 2614, 100], "common": true},
+      {"name": "Site hall", "site": "B", "at": [163, 3102, 470], "common": true},
+      {"name": "Green boxes", "site": "B", "at": [1112, 173, 100], "common": true},
+      {"name": "Snow pile", "site": "B", "at": [-1736, 2628, 234], "common": false},
+      {"name": "Boiler", "site": "Mid", "at": [-3092, 3306, 406], "common": true},
+      {"name": "Blue", "site": "Mid", "at": [-2821, -17, 100], "common": true},
+      {"name": "Tube", "site": "Mid", "at": [-2346, 1611, 470], "common": true},
+      {"name": "Pallet", "site": "Mid", "at": [-4584, 1611, 294], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Belt", "path": [[-5805, -1916], [-5805, -967], [-5805, -424], [-6890, 390], [-7161, 1746], [-7161, 2424]], "steps": [
+        {"spot": 9, "turn": -50, "far_m": 17, "up": 0, "from": [-5845, -394]},
+        {"spot": 4, "turn": 100, "far_m": 2, "up": 1, "from": [-6006, -273]},
+        {"spot": 3, "turn": -86, "far_m": 16, "up": 0, "from": [-5966, -303]},
+        {"spot": 7, "turn": 9, "far_m": 31, "up": 2, "from": [-7021, 1043]},
+        {"spot": 6, "inside": true},
+        {"spot": 5, "inside": true},
+        {"spot": 0, "inside": true},
+        {"spot": 1, "inside": true}
+      ]},
+      {"site": "A", "name": "A Screen", "path": [[-3906, 2289], [-4449, 2289], [-5127, 3102], [-5669, 3238]], "steps": [
+        {"spot": 23, "turn": 52, "far_m": 9, "up": 5, "from": [-4054, 2289]},
+        {"spot": 6, "turn": 41, "far_m": 18, "up": 3, "from": [-4804, 2715]},
+        {"spot": 2, "turn": 15, "far_m": 4, "up": 0, "from": [-4933, 2870]},
+        {"spot": 5, "inside": true},
+        {"spot": 1, "inside": true},
+        {"spot": 3, "inside": true},
+        {"spot": 7, "inside": true}
+      ]},
+      {"site": "B", "name": "B Green", "path": [[-1329, -1645], [-515, -560], [-244, 119], [1519, 186], [1926, 390], [1655, 1339]], "steps": [
+        {"spot": 11, "turn": -83, "far_m": 17, "up": 0, "from": [-496, -511]},
+        {"spot": 18, "turn": -57, "far_m": 15, "up": 0, "from": [-341, -124]},
+        {"spot": 15, "turn": 56, "far_m": 25, "up": 0, "from": [1519, 186]},
+        {"spot": 12, "turn": -28, "far_m": 35, "up": 0, "from": [1740, 1039]},
+        {"spot": 16, "inside": true},
+        {"spot": 10, "inside": true},
+        {"spot": 17, "inside": true},
+        {"spot": 14, "inside": true}
+      ]},
+      {"site": "B", "name": "Orange", "path": [[-2821, 661], [-1872, 1339], [-380, 1611], [298, 1746]], "steps": [
+        {"spot": 21, "turn": -126, "far_m": 7, "up": 0, "from": [-2821, 661]},
+        {"spot": 20, "turn": 60, "far_m": 27, "up": 7, "from": [-2821, 661]},
+        {"spot": 14, "turn": -29, "far_m": 13, "up": 0, "from": [-2285, 1044]},
+        {"spot": 19, "turn": 36, "far_m": 16, "up": 5, "from": [-2243, 1074]},
+        {"spot": 16, "inside": true},
+        {"spot": 17, "inside": true},
+        {"spot": 18, "inside": true},
+        {"spot": 15, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Mid", "path": [[-3906, -1238], [-3092, -221], [-2821, 932], [-2957, 2017]], "steps": [
+        {"spot": 21, "turn": -6, "far_m": 8, "up": 0, "from": [-3374, -573]},
+        {"spot": 20, "turn": 13, "far_m": 35, "up": 5, "from": [-3081, -170]},
+        {"spot": 14, "turn": -90, "far_m": 19, "up": 0, "from": [-2828, 984]},
+        {"spot": 23, "turn": 81, "far_m": 17, "up": 7, "from": [-2899, 1552]},
+        {"spot": 22, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Jam/Jam": {
+    "name": "Lotus",
+    "spots": [
+      {"name": "Tree", "site": "A", "at": [6101, 5891, 301], "common": true},
+      {"name": "Hut", "site": "A", "at": [8067, 5592, 300], "common": true},
+      {"name": "Stairs", "site": "A", "at": [7321, 3788, 301], "common": true},
+      {"name": "Drop", "site": "A", "at": [9424, 6297, 300], "common": true},
+      {"name": "Top", "site": "A", "at": [8813, 4602, 675], "common": true},
+      {"name": "Back box", "site": "A", "at": [8813, 6433, 300], "common": true},
+      {"name": "Hut box", "site": "A", "at": [7389, 5823, 309], "common": true},
+      {"name": "Main box", "site": "A", "at": [5490, 3924, 301], "common": true},
+      {"name": "Rubble", "site": "A", "at": [4066, 5348, 303], "common": false},
+      {"name": "Root", "site": "A", "at": [3930, 2771, 303], "common": false},
+      {"name": "Site left corner", "site": "A", "at": [7186, 4941, 300], "common": false},
+      {"name": "Upper", "site": "B", "at": [7728, 804, 496], "common": true},
+      {"name": "Left corner", "site": "B", "at": [5965, -783, 203], "common": true},
+      {"name": "Site box", "site": "B", "at": [7321, 330, 203], "common": true},
+      {"name": "Right corner", "site": "B", "at": [6101, 1279, 204], "common": true},
+      {"name": "C Link", "site": "B", "at": [7592, -281, 203], "common": true},
+      {"name": "A Link", "site": "B", "at": [6236, 2500, 297], "common": true},
+      {"name": "Main box", "site": "B", "at": [4812, -416, 200], "common": true},
+      {"name": "Pillars corner", "site": "B", "at": [3930, -145, 302], "common": false},
+      {"name": "Hall", "site": "C", "at": [8067, -4852, 300], "common": true},
+      {"name": "Bend", "site": "C", "at": [4744, -5231, 100], "common": true},
+      {"name": "Bend box", "site": "C", "at": [5490, -5177, 100], "common": true},
+      {"name": "Waterfall", "site": "C", "at": [6779, -1976, 106], "common": true},
+      {"name": "Back site", "site": "C", "at": [6372, -5367, 199], "common": true},
+      {"name": "Under site", "site": "C", "at": [6779, -3929, 177], "common": true},
+      {"name": "Hall box", "site": "C", "at": [7186, -3441, 300], "common": true},
+      {"name": "Main box", "site": "C", "at": [5422, -2085, 151], "common": false},
+      {"name": "Mound corner", "site": "C", "at": [3184, -2003, 150], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[3930, 4127], [4880, 4127], [5965, 3449], [6914, 3720], [7118, 4263]], "steps": [
+        {"spot": 8, "turn": 84, "far_m": 12, "up": 0, "from": [3930, 4127]},
+        {"spot": 9, "turn": -90, "far_m": 14, "up": 0, "from": [3930, 4127]},
+        {"spot": 7, "turn": -7, "far_m": 16, "up": 0, "from": [3930, 4127]},
+        {"spot": 2, "turn": -6, "far_m": 34, "up": 0, "from": [3930, 4127]},
+        {"spot": 0, "turn": 46, "far_m": 24, "up": 0, "from": [4405, 4127]},
+        {"spot": 10, "turn": 56, "far_m": 13, "up": 0, "from": [6764, 3678]},
+        {"spot": 6, "turn": 58, "far_m": 22, "up": 0, "from": [6764, 3678]},
+        {"spot": 1, "inside": true},
+        {"spot": 4, "inside": true}
+      ]},
+      {"site": "A", "name": "A Tree", "path": [[5151, 4941], [5829, 5212], [6507, 5484], [7050, 6297], [7592, 6297]], "steps": [
+        {"spot": 7, "turn": -93, "far_m": 11, "up": 0, "from": [5151, 4941]},
+        {"spot": 0, "turn": 23, "far_m": 13, "up": 0, "from": [5151, 4941]},
+        {"spot": 2, "turn": -50, "far_m": 25, "up": 0, "from": [5151, 4941]},
+        {"spot": 6, "turn": -79, "far_m": 6, "up": 1, "from": [6879, 6040]},
+        {"spot": 10, "turn": -131, "far_m": 11, "up": 0, "from": [6879, 6040]},
+        {"spot": 5, "turn": -45, "far_m": 20, "up": 0, "from": [6879, 6040]},
+        {"spot": 3, "turn": -52, "far_m": 25, "up": 0, "from": [6936, 6126]},
+        {"spot": 1, "inside": true},
+        {"spot": 4, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[4609, 465], [5015, -77], [5558, -254], [6101, -254]], "steps": [
+        {"spot": 17, "turn": -24, "far_m": 9, "up": 0, "from": [4609, 465]},
+        {"spot": 13, "turn": 30, "far_m": 22, "up": 0, "from": [5163, -125]},
+        {"spot": 12, "turn": -30, "far_m": 8, "up": 0, "from": [5459, -222]},
+        {"spot": 14, "turn": 74, "far_m": 16, "up": 0, "from": [5666, -254]},
+        {"spot": 15, "inside": true},
+        {"spot": 11, "inside": true},
+        {"spot": 16, "inside": true}
+      ]},
+      {"site": "B", "name": "A Link", "path": [[6101, 3449], [6236, 2093], [6372, 1415], [6372, 1008]], "steps": [
+        {"spot": 7, "turn": -134, "far_m": 8, "up": 0, "from": [6101, 3449]},
+        {"spot": 16, "turn": 11, "far_m": 2, "up": -1, "from": [6176, 2696]},
+        {"spot": 14, "turn": -63, "far_m": 3, "up": -16, "from": [6372, 1415]},
+        {"spot": 11, "turn": 66, "far_m": 15, "up": 8, "from": [6372, 1415]},
+        {"spot": 12, "turn": -10, "far_m": 22, "up": -2, "from": [6372, 1415]},
+        {"spot": 13, "inside": true},
+        {"spot": 15, "inside": true},
+        {"spot": 17, "inside": true}
+      ]},
+      {"site": "C", "name": "C Main", "path": [[3252, -2654], [5151, -3061], [5219, -3604], [5422, -4282], [6101, -4418]], "steps": [
+        {"spot": 27, "turn": 108, "far_m": 7, "up": 0, "from": [3252, -2654]},
+        {"spot": 17, "turn": 89, "far_m": 25, "up": 1, "from": [4252, -2869]},
+        {"spot": 26, "turn": 56, "far_m": 12, "up": 0, "from": [4551, -2933]},
+        {"spot": 20, "turn": -85, "far_m": 22, "up": -1, "from": [5001, -3029]},
+        {"spot": 24, "turn": 65, "far_m": 15, "up": 3, "from": [5248, -3701]},
+        {"spot": 25, "turn": 87, "far_m": 19, "up": 6, "from": [5306, -3894]},
+        {"spot": 23, "turn": -46, "far_m": 12, "up": 1, "from": [5713, -4340]},
+        {"spot": 21, "inside": true},
+        {"spot": 19, "inside": true}
+      ]},
+      {"site": "C", "name": "C Link", "path": [[5015, -349], [5558, -891], [6236, -1908], [6372, -2790], [6779, -3604]], "steps": [
+        {"spot": 17, "turn": -117, "far_m": 2, "up": 2, "from": [5015, -349]},
+        {"spot": 13, "turn": 61, "far_m": 24, "up": 0, "from": [5015, -349]},
+        {"spot": 22, "turn": 32, "far_m": 8, "up": -1, "from": [6067, -1654]},
+        {"spot": 24, "turn": -16, "far_m": 24, "up": 1, "from": [6067, -1654]},
+        {"spot": 19, "turn": 16, "far_m": 21, "up": 4, "from": [6620, -3287]},
+        {"spot": 25, "turn": 52, "far_m": 6, "up": 14, "from": [6643, -3333]},
+        {"spot": 23, "inside": true},
+        {"spot": 21, "inside": true},
+        {"spot": 20, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Pitt/Pitt": {
+    "name": "Pearl",
+    "spots": [
+      {"name": "Dugout", "site": "A", "at": [7675, 5546, 200], "common": true},
+      {"name": "Secret", "site": "A", "at": [8614, 5672, 200], "common": true},
+      {"name": "Flowers", "site": "A", "at": [8363, 3543, 300], "common": true},
+      {"name": "Link corner", "site": "A", "at": [7550, 2479, 500], "common": true},
+      {"name": "Default box", "site": "A", "at": [8075, 4420, 300], "common": true},
+      {"name": "Site right corner", "site": "A", "at": [6736, 5546, 300], "common": true},
+      {"name": "Near left corner", "site": "A", "at": [7086, 3956, 300], "common": true},
+      {"name": "Back site", "site": "A", "at": [8489, 5046, 300], "common": true},
+      {"name": "Main pillar", "site": "A", "at": [4920, 6085, 600], "common": false},
+      {"name": "Art box", "site": "A", "at": [5108, 2754, 702], "common": false},
+      {"name": "Hall", "site": "B", "at": [7988, -4783, 250], "common": true},
+      {"name": "Screen", "site": "B", "at": [6673, -5346, 250], "common": true},
+      {"name": "Tower", "site": "B", "at": [6736, -2529, 700], "common": true},
+      {"name": "Default boxes", "site": "B", "at": [7262, -3969, 250], "common": true},
+      {"name": "Under Tower", "site": "B", "at": [6423, -3030, 250], "common": true},
+      {"name": "Ramp corner", "site": "B", "at": [4294, -5847, 250], "common": true},
+      {"name": "Main pillar", "site": "B", "at": [4670, -5008, 250], "common": true},
+      {"name": "Site right box", "site": "B", "at": [6047, -3593, 250], "common": true},
+      {"name": "Link corner", "site": "B", "at": [5046, -3305, 350], "common": true},
+      {"name": "Tunnel", "site": "B", "at": [7237, -1778, 250], "common": false},
+      {"name": "Connector", "site": "Mid", "at": [6423, 1502, 700], "common": true},
+      {"name": "Connector corner", "site": "Mid", "at": [6047, -326, 700], "common": true},
+      {"name": "Doors box", "site": "Mid", "at": [5509, 288, 800], "common": false},
+      {"name": "Doors pillar", "site": "Mid", "at": [4983, 801, 800], "common": true},
+      {"name": "Shops", "site": "Mid", "at": [2166, -551, 997], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[4232, 5108], [5233, 5734], [5859, 5108], [6047, 4482], [6736, 4482]], "steps": [
+        {"spot": 6, "turn": 39, "far_m": 14, "up": -8, "from": [5975, 4723]},
+        {"spot": 7, "turn": 82, "far_m": 25, "up": -4, "from": [5989, 4675]},
+        {"spot": 5, "turn": 68, "far_m": 11, "up": -3, "from": [6312, 4482]},
+        {"spot": 4, "inside": true},
+        {"spot": 0, "inside": true},
+        {"spot": 2, "inside": true},
+        {"spot": 3, "inside": true}
+      ]},
+      {"site": "A", "name": "A Link", "path": [[4983, 1603], [5484, 2855], [6360, 2729], [6861, 2479], [7237, 3355], [7237, 3981]], "steps": [
+        {"spot": 9, "turn": 16, "far_m": 12, "up": -5, "from": [4983, 1603]},
+        {"spot": 3, "turn": -68, "far_m": 22, "up": -5, "from": [5335, 2484]},
+        {"spot": 20, "turn": -62, "far_m": 14, "up": 5, "from": [5971, 2785]},
+        {"spot": 6, "turn": 15, "far_m": 15, "up": -8, "from": [6861, 2479]},
+        {"spot": 5, "turn": 31, "far_m": 26, "up": -4, "from": [7078, 2986]},
+        {"spot": 4, "inside": true},
+        {"spot": 2, "inside": true},
+        {"spot": 0, "inside": true},
+        {"spot": 7, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[1728, -3030], [2229, -5033], [3606, -5283], [5233, -5033], [5859, -5033], [6360, -4532]], "steps": [
+        {"spot": 15, "turn": -56, "far_m": 8, "up": 0, "from": [3758, -5260]},
+        {"spot": 16, "turn": 33, "far_m": 2, "up": 0, "from": [4521, -5143]},
+        {"spot": 12, "turn": 65, "far_m": 28, "up": 9, "from": [5546, -5033]},
+        {"spot": 14, "turn": 68, "far_m": 22, "up": 0, "from": [5599, -5033]},
+        {"spot": 17, "turn": 45, "far_m": 13, "up": 0, "from": [6038, -4854]},
+        {"spot": 11, "turn": -104, "far_m": 8, "up": 0, "from": [6253, -4640]},
+        {"spot": 10, "turn": -50, "far_m": 17, "up": 0, "from": [6253, -4640]},
+        {"spot": 13, "inside": true},
+        {"spot": 18, "inside": true}
+      ]},
+      {"site": "B", "name": "B Link", "path": [[3731, -776], [5233, -776], [5233, -2404], [5484, -3092], [5859, -3155]], "steps": [
+        {"spot": 21, "turn": 23, "far_m": 12, "up": 2, "from": [4983, -776]},
+        {"spot": 22, "turn": 64, "far_m": 12, "up": 7, "from": [4983, -776]},
+        {"spot": 18, "turn": -89, "far_m": 25, "up": -7, "from": [4983, -776]},
+        {"spot": 14, "turn": 62, "far_m": 10, "up": -6, "from": [5412, -2896]},
+        {"spot": 13, "turn": 40, "far_m": 21, "up": -3, "from": [5412, -2896]},
+        {"spot": 17, "turn": -57, "far_m": 5, "up": -11, "from": [5859, -3155]},
+        {"spot": 11, "turn": -60, "far_m": 23, "up": -2, "from": [5859, -3155]},
+        {"spot": 12, "inside": true},
+        {"spot": 16, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Mid", "path": [[1477, 1102], [2354, 851], [3606, 1227], [4733, 789], [5359, 351]], "steps": [
+        {"spot": 23, "turn": 17, "far_m": 3, "up": 0, "from": [4639, 825]},
+        {"spot": 22, "turn": 4, "far_m": 6, "up": 0, "from": [5025, 584]},
+        {"spot": 21, "inside": true},
+        {"spot": 20, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Bonsai/Bonsai": {
+    "name": "Split",
+    "spots": [
+      {"name": "Heaven", "site": "A", "at": [5500, -6728, 551], "common": true},
+      {"name": "Tower", "site": "A", "at": [4812, -7166, 650], "common": false},
+      {"name": "Screens", "site": "A", "at": [6252, -8731, 200], "common": true},
+      {"name": "Under Heaven", "site": "A", "at": [5563, -5789, 101], "common": true},
+      {"name": "Main nook", "site": "A", "at": [5876, -4913, 201], "common": true},
+      {"name": "Default box", "site": "A", "at": [7892, -6515, 0], "common": true},
+      {"name": "Back", "site": "A", "at": [7065, -7968, 0], "common": true},
+      {"name": "Back left corner", "site": "A", "at": [8130, -7479, 0], "common": true},
+      {"name": "Back right corner", "site": "A", "at": [8167, -5564, 5], "common": true},
+      {"name": "Near right box", "site": "A", "at": [6940, -7016, 19], "common": false},
+      {"name": "Ramp corner", "site": "A", "at": [4248, -4036, 551], "common": true},
+      {"name": "Ramp boxes", "site": "A", "at": [4123, -5414, 652], "common": false},
+      {"name": "Heaven", "site": "B", "at": [-697, -6478, 922], "common": true},
+      {"name": "Hell", "site": "B", "at": [-948, -5476, 301], "common": true},
+      {"name": "Pillar", "site": "B", "at": [-2137, -6390, 400], "common": true},
+      {"name": "Back corner", "site": "B", "at": [-3013, -7730, 300], "common": true},
+      {"name": "Back boxes", "site": "B", "at": [-3426, -5727, 300], "common": true},
+      {"name": "Alley", "site": "B", "at": [-1386, -8105, 400], "common": true},
+      {"name": "Default box", "site": "B", "at": [-1048, -6791, 400], "common": true},
+      {"name": "Garage box", "site": "B", "at": [-1924, -4212, 300], "common": false},
+      {"name": "Garage corner", "site": "B", "at": [-2325, -3097, 300], "common": true},
+      {"name": "Tower corner", "site": "B", "at": [117, -4162, 900], "common": true},
+      {"name": "Vent", "site": "Mid", "at": [2433, -5727, 650], "common": true},
+      {"name": "Mail", "site": "Mid", "at": [930, -5138, 800], "common": true},
+      {"name": "Top box", "site": "Mid", "at": [2308, -4362, 650], "common": true},
+      {"name": "Rope corner", "site": "Mid", "at": [2057, -3285, 450], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[7191, -4036], [6439, -4287], [6252, -4537], [6252, -5288], [6252, -6040]], "steps": [
+        {"spot": 4, "turn": 15, "far_m": 16, "up": 0, "from": [7191, -4036]},
+        {"spot": 0, "turn": 49, "far_m": 27, "up": 7, "from": [6539, -4253]},
+        {"spot": 10, "turn": -105, "far_m": 21, "up": 10, "from": [6252, -4587]},
+        {"spot": 2, "turn": 0, "far_m": 35, "up": 0, "from": [6252, -5238]},
+        {"spot": 3, "turn": -57, "far_m": 8, "up": -6, "from": [6252, -5339]},
+        {"spot": 9, "turn": 27, "far_m": 15, "up": -5, "from": [6252, -5639]},
+        {"spot": 7, "turn": 48, "far_m": 25, "up": -3, "from": [6252, -5789]},
+        {"spot": 5, "inside": true},
+        {"spot": 8, "inside": true}
+      ]},
+      {"site": "A", "name": "A Ramp", "path": [[5312, -4475], [4686, -4287], [4436, -5163], [4561, -5914]], "steps": [
+        {"spot": 10, "turn": -6, "far_m": 12, "up": 10, "from": [5312, -4475]},
+        {"spot": 11, "turn": 65, "far_m": 14, "up": 9, "from": [5024, -4388]},
+        {"spot": 1, "turn": 19, "far_m": 28, "up": 2, "from": [4673, -4336]},
+        {"spot": 3, "inside": true},
+        {"spot": 0, "inside": true},
+        {"spot": 4, "inside": true}
+      ]},
+      {"site": "B", "name": "Garage", "path": [[-948, -2784], [-1699, -3661], [-2700, -4036], [-2763, -4913], [-2763, -5539]], "steps": [
+        {"spot": 19, "turn": 6, "far_m": 17, "up": 0, "from": [-948, -2784]},
+        {"spot": 20, "turn": -91, "far_m": 7, "up": 0, "from": [-2080, -3804]},
+        {"spot": 15, "turn": -1, "far_m": 34, "up": 0, "from": [-2719, -4294]},
+        {"spot": 16, "turn": -34, "far_m": 11, "up": 0, "from": [-2759, -4861]},
+        {"spot": 13, "turn": 77, "far_m": 19, "up": 0, "from": [-2763, -5069]},
+        {"spot": 14, "inside": true},
+        {"spot": 18, "inside": true},
+        {"spot": 12, "inside": true},
+        {"spot": 17, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Mid Bottom", "path": [[3059, -3035], [2433, -3010], [1932, -3410], [1932, -4162]], "steps": [
+        {"spot": 25, "turn": -12, "far_m": 1, "up": 0, "from": [2141, -3244]},
+        {"spot": 24, "turn": 62, "far_m": 11, "up": 10, "from": [2099, -3277]},
+        {"spot": 22, "turn": 59, "far_m": 25, "up": 5, "from": [2099, -3277]},
+        {"spot": 23, "turn": -46, "far_m": 14, "up": 10, "from": [1932, -4162]}
+      ]},
+      {"site": "B", "name": "B Tower", "path": [[1807, -4662], [1056, -4662], [430, -4725], [179, -5288], [-259, -5789]], "steps": [
+        {"spot": 23, "turn": 28, "far_m": 10, "up": 9, "from": [1807, -4662]},
+        {"spot": 25, "turn": -100, "far_m": 14, "up": -8, "from": [1807, -4662]},
+        {"spot": 21, "turn": -37, "far_m": 10, "up": 5, "from": [951, -4673]},
+        {"spot": 13, "turn": -45, "far_m": 12, "up": -30, "from": [78, -5404]},
+        {"spot": 16, "turn": -45, "far_m": 35, "up": -10, "from": [11, -5481]},
+        {"spot": 12, "inside": true},
+        {"spot": 18, "inside": true},
+        {"spot": 14, "inside": true},
+        {"spot": 17, "inside": true}
+      ]}
+    ]
+  },
+  "/Game/Maps/Plummet/Plummet": {
+    "name": "Summit",
+    "spots": [
+      {"name": "Garden box", "site": "A", "at": [7844, 9785, 98], "common": true},
+      {"name": "Site crate", "site": "A", "at": [6932, 11933, 95], "common": true},
+      {"name": "Back site box", "site": "A", "at": [7583, 11998, 95], "common": true},
+      {"name": "Art", "site": "A", "at": [9211, 9654, 100], "common": true},
+      {"name": "Cave", "site": "A", "at": [9146, 12259, 100], "common": true},
+      {"name": "Hall", "site": "A", "at": [9927, 8483, 100], "common": true},
+      {"name": "Link", "site": "A", "at": [8495, 7832, 200], "common": true},
+      {"name": "Site left corner", "site": "A", "at": [6737, 11087, 95], "common": true},
+      {"name": "Site back corner", "site": "A", "at": [7974, 11608, 97], "common": true},
+      {"name": "Garden boxes", "site": "A", "at": [8560, 11347, 95], "common": true},
+      {"name": "Garden right corner", "site": "A", "at": [7127, 10371, 98], "common": true},
+      {"name": "Main corner", "site": "A", "at": [5109, 10696, 100], "common": false},
+      {"name": "Tower", "site": "B", "at": [10252, 1321, 550], "common": true},
+      {"name": "Drop", "site": "B", "at": [9797, 149, 100], "common": true},
+      {"name": "Triples", "site": "B", "at": [8495, 566, 100], "common": true},
+      {"name": "Close box", "site": "B", "at": [7583, 2037, 100], "common": true},
+      {"name": "Back box", "site": "B", "at": [8690, 227, 100], "common": true},
+      {"name": "Gym", "site": "B", "at": [10122, 2949, 100], "common": true},
+      {"name": "Trophy", "site": "B", "at": [9406, 3535, 100], "common": true},
+      {"name": "Default nook", "site": "B", "at": [8742, 1608, 100], "common": true},
+      {"name": "Back right box", "site": "B", "at": [9601, 1933, 100], "common": true},
+      {"name": "Link corner", "site": "B", "at": [7974, 2949, 101], "common": true},
+      {"name": "Main ledge", "site": "B", "at": [6151, 540, 100], "common": true},
+      {"name": "Main box", "site": "B", "at": [6021, 2623, 200], "common": false},
+      {"name": "Window", "site": "Mid", "at": [8755, 5813, 300], "common": true},
+      {"name": "Bottom box", "site": "Mid", "at": [8039, 6035, 100], "common": true},
+      {"name": "Fountain", "site": "Mid", "at": [5630, 5423, 200], "common": true},
+      {"name": "Bend", "site": "Mid", "at": [6541, 8027, 200], "common": true},
+      {"name": "Tiles corner", "site": "Mid", "at": [4823, 4381, 202], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[4719, 8743], [5630, 8743], [5565, 9264], [5760, 10175], [6541, 10175], [7323, 10045]], "steps": [
+        {"spot": 11, "turn": 95, "far_m": 20, "up": 0, "from": [5276, 8743]},
+        {"spot": 10, "turn": -57, "far_m": 15, "up": 0, "from": [5684, 9821]},
+        {"spot": 0, "turn": -83, "far_m": 21, "up": 0, "from": [5717, 9973]},
+        {"spot": 7, "inside": true},
+        {"spot": 8, "inside": true},
+        {"spot": 9, "inside": true},
+        {"spot": 1, "inside": true}
+      ]},
+      {"site": "A", "name": "A Link", "path": [[6411, 7180], [6932, 7962], [8495, 7506], [8560, 8483], [8495, 9264]], "steps": [
+        {"spot": 27, "turn": 25, "far_m": 9, "up": 0, "from": [6411, 7180]},
+        {"spot": 6, "turn": -49, "far_m": 18, "up": 0, "from": [6701, 7615]},
+        {"spot": 0, "turn": 26, "far_m": 14, "up": -4, "from": [8551, 8587]},
+        {"spot": 10, "turn": 36, "far_m": 22, "up": -2, "from": [8538, 8743]},
+        {"spot": 7, "turn": 36, "far_m": 27, "up": -1, "from": [8512, 9055]},
+        {"spot": 3, "inside": true},
+        {"spot": 5, "inside": true},
+        {"spot": 9, "inside": true},
+        {"spot": 8, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[4719, 2753], [6281, 2688], [6541, 1061], [7323, 996], [7844, 930]], "steps": [
+        {"spot": 23, "turn": -38, "far_m": 1, "up": 0, "from": [5928, 2703]},
+        {"spot": 22, "turn": -90, "far_m": 22, "up": -3, "from": [6231, 2690]},
+        {"spot": 16, "turn": 53, "far_m": 25, "up": 0, "from": [6486, 1406]},
+        {"spot": 19, "turn": 22, "far_m": 19, "up": 0, "from": [6906, 1030]},
+        {"spot": 12, "turn": 9, "far_m": 35, "up": 7, "from": [6802, 1039]},
+        {"spot": 21, "turn": 82, "far_m": 20, "up": 0, "from": [7427, 983]},
+        {"spot": 15, "turn": 105, "far_m": 11, "up": 0, "from": [7739, 944]},
+        {"spot": 14, "inside": true},
+        {"spot": 20, "inside": true}
+      ]},
+      {"site": "B", "name": "B Link", "path": [[7323, 5097], [7453, 3665], [8234, 3274], [8495, 3014], [8104, 2493], [7844, 2233]], "steps": [
+        {"spot": 25, "turn": 137, "far_m": 12, "up": 0, "from": [7323, 5097]},
+        {"spot": 18, "turn": 72, "far_m": 20, "up": 0, "from": [7425, 3972]},
+        {"spot": 21, "turn": -44, "far_m": 6, "up": 0, "from": [7775, 3504]},
+        {"spot": 15, "turn": -77, "far_m": 14, "up": 0, "from": [7912, 3435]},
+        {"spot": 20, "turn": 93, "far_m": 15, "up": -7, "from": [8327, 2791]},
+        {"spot": 19, "inside": true},
+        {"spot": 14, "inside": true},
+        {"spot": 16, "inside": true},
+        {"spot": 17, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Mid", "path": [[3937, 6660], [4849, 6529], [6021, 6009], [7193, 5878]], "steps": [
+        {"spot": 28, "turn": -76, "far_m": 22, "up": 0, "from": [4596, 6566]},
+        {"spot": 26, "turn": -47, "far_m": 10, "up": 0, "from": [5318, 6321]},
+        {"spot": 24, "turn": 17, "far_m": 31, "up": 2, "from": [5646, 6175]},
+        {"spot": 25, "turn": 22, "far_m": 23, "up": -3, "from": [5786, 6113]},
+        {"spot": 27, "turn": 95, "far_m": 21, "up": 0, "from": [5880, 6071]}
+      ]}
+    ]
+  },
+  "/Game/Maps/Juliett/Juliett": {
+    "name": "Sunset",
+    "spots": [
+      {"name": "Elbow", "site": "A", "at": [-25, 4858, 213], "common": true},
+      {"name": "Alley", "site": "A", "at": [3481, 4044, 100], "common": true},
+      {"name": "Generator", "site": "A", "at": [1790, 4457, 98], "common": true},
+      {"name": "Green box", "site": "A", "at": [1290, 3130, 100], "common": true},
+      {"name": "Link", "site": "A", "at": [2416, 2354, 300], "common": true},
+      {"name": "Back right corner", "site": "A", "at": [2416, 4670, 100], "common": true},
+      {"name": "Elbow box", "site": "A", "at": [1102, 5834, 218], "common": true},
+      {"name": "Near left corner", "site": "A", "at": [-150, 2291, 100], "common": true},
+      {"name": "Main box", "site": "A", "at": [-926, 3556, 8], "common": true},
+      {"name": "Back box", "site": "A", "at": [2855, 2967, 300], "common": false},
+      {"name": "Boba", "site": "B", "at": [2604, -4344, 400], "common": true},
+      {"name": "Back site", "site": "B", "at": [2103, -5659, 403], "common": true},
+      {"name": "Central block", "site": "B", "at": [726, -4582, 197], "common": true},
+      {"name": "Market", "site": "B", "at": [225, -3593, 201], "common": true},
+      {"name": "Market truck", "site": "B", "at": [413, -2216, 201], "common": true},
+      {"name": "Near left corner", "site": "B", "at": [100, -5659, 201], "common": true},
+      {"name": "Back right box", "site": "B", "at": [1953, -3506, 400], "common": true},
+      {"name": "Main box", "site": "B", "at": [-1252, -4607, 200], "common": true},
+      {"name": "Main car", "site": "B", "at": [-1590, -3030, 400], "common": false},
+      {"name": "Default stairs", "site": "B", "at": [1102, -4094, 400], "common": false},
+      {"name": "Courtyard boxes", "site": "Mid", "at": [601, -651, 203], "common": true},
+      {"name": "Tiles", "site": "Mid", "at": [726, 726, 129], "common": true},
+      {"name": "Door", "site": "Mid", "at": [2216, -1089, 401], "common": true},
+      {"name": "Top corner", "site": "Mid", "at": [851, -2529, 201], "common": false}
+    ],
+    "ways": [
+      {"site": "A", "name": "A Main", "path": [[-2404, 2291], [-1402, 2416], [-1465, 3355], [-901, 3794], [100, 3794], [225, 2855], [977, 2604]], "steps": [
+        {"spot": 8, "turn": -52, "far_m": 7, "up": 1, "from": [-1447, 3095]},
+        {"spot": 7, "turn": -88, "far_m": 15, "up": 1, "from": [-200, 3794]},
+        {"spot": 4, "turn": 7, "far_m": 18, "up": 6, "from": [676, 2704]},
+        {"spot": 3, "turn": 57, "far_m": 7, "up": 0, "from": [726, 2688]},
+        {"spot": 5, "turn": 71, "far_m": 25, "up": 0, "from": [876, 2638]},
+        {"spot": 2, "inside": true},
+        {"spot": 0, "inside": true},
+        {"spot": 1, "inside": true}
+      ]},
+      {"site": "A", "name": "A Elbow", "path": [[-1465, 3355], [-901, 3794], [100, 3794], [351, 4482], [225, 5233], [1227, 5609], [2229, 5484]], "steps": [
+        {"spot": 8, "turn": -17, "far_m": 6, "up": 1, "from": [-1465, 3355]},
+        {"spot": 7, "turn": -88, "far_m": 15, "up": 1, "from": [-200, 3794]},
+        {"spot": 0, "turn": 36, "far_m": 5, "up": 12, "from": [351, 4482]},
+        {"spot": 6, "turn": -48, "far_m": 13, "up": 3, "from": [292, 4833]},
+        {"spot": 1, "turn": -36, "far_m": 21, "up": -3, "from": [1928, 5521]},
+        {"spot": 5, "turn": -67, "far_m": 9, "up": -8, "from": [2178, 5490]},
+        {"spot": 2, "inside": true},
+        {"spot": 3, "inside": true}
+      ]},
+      {"site": "B", "name": "B Main", "path": [[-2153, -3155], [-1402, -3906], [-1277, -5033], [-651, -5033], [-25, -5033]], "steps": [
+        {"spot": 18, "turn": 58, "far_m": 6, "up": 0, "from": [-2153, -3155]},
+        {"spot": 17, "turn": -24, "far_m": 9, "up": -3, "from": [-1581, -3727]},
+        {"spot": 15, "turn": 48, "far_m": 18, "up": 0, "from": [-1323, -4623]},
+        {"spot": 12, "turn": 91, "far_m": 20, "up": 0, "from": [-1300, -4828]},
+        {"spot": 16, "turn": 26, "far_m": 35, "up": 3, "from": [-1173, -5033]},
+        {"spot": 13, "turn": 57, "far_m": 17, "up": 0, "from": [-703, -5033]},
+        {"spot": 11, "turn": -13, "far_m": 27, "up": 4, "from": [-547, -5033]},
+        {"spot": 10, "inside": true},
+        {"spot": 14, "inside": true}
+      ]},
+      {"site": "B", "name": "Market", "path": [[1102, -776], [726, -2028], [351, -2905], [225, -3906]], "steps": [
+        {"spot": 20, "turn": -87, "far_m": 5, "up": 0, "from": [1102, -776]},
+        {"spot": 14, "turn": -9, "far_m": 16, "up": 0, "from": [1102, -776]},
+        {"spot": 13, "turn": 9, "far_m": 10, "up": 0, "from": [469, -2628]},
+        {"spot": 15, "turn": 2, "far_m": 28, "up": 0, "from": [351, -2905]},
+        {"spot": 19, "turn": 57, "far_m": 11, "up": 11, "from": [288, -3405]},
+        {"spot": 12, "turn": 33, "far_m": 11, "up": 0, "from": [263, -3606]},
+        {"spot": 10, "turn": 84, "far_m": 24, "up": 5, "from": [238, -3806]},
+        {"spot": 17, "inside": true},
+        {"spot": 16, "inside": true}
+      ]},
+      {"site": "Mid", "name": "Tiles", "path": [[-901, 2354], [-901, 1352], [-1027, 225], [-401, -401]], "steps": [
+        {"spot": 21, "turn": 77, "far_m": 17, "up": 1, "from": [-907, 1301]},
+        {"spot": 20, "inside": true},
+        {"spot": 22, "inside": true}
+      ]}
+    ]
+  }
+}
